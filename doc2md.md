@@ -19,7 +19,7 @@ in a subfolder `doc`.
 
  - http://github.com/blasterbug/SmileANN/wiki/neuron
  - http://github.com/blasterbug/SmileANN/wiki/faces
- - http://github.com/blasterbug/pydocmd/doc2md.py/
+ - http://github.com/blasterbug/doc2md.py/wiki/doc2md
    
  - __Author__: Benjamin Sientzoff 
  - __Version__: 0.1b 
